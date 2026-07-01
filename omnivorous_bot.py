@@ -10,7 +10,7 @@ from telegram.ext import Application, MessageHandler, filters
 import subprocess
 
 # Конфигурация
-TOKEN = "7696951192:AAGNlKi2P3jqxj2ZFZvSnIZComf2P67p1IU"
+TOKEN = "xxxxxxxxxxxxxxxxxxxxx"
 AUDIO_DIR = Path("D:/audio")
 FIXED_AUDIO_PATH = AUDIO_DIR / "audio.wav"
 SCRIPT_PATH = "main_processor.py"
